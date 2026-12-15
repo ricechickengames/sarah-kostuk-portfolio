@@ -8,6 +8,7 @@ Make future changes in the project files, then commit them to GitHub:
 
 - content/portfolio.json: page text, project folders, books, and links.
 - art-library/media.json: the Art gallery media collection.
+- content/graphic-design.json: the Graphic Design folder and its selected designs. These entries reference the existing compiled media files. The build removes them from the public Art & Craft gallery, so each piece appears in one collection.
 - assets/: photos, videos, and the resume PDF.
 - project-bundles/: existing bundled HTML/CSS/JavaScript projects. The build continues to compile them and the Art collection without the CMS.
 - content/project-details.json: the introduction and individual project descriptions in the Folder studio layout.
