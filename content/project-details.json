@@ -1,0 +1,65 @@
+{
+  "introduction": {
+    "eyebrow": "Design · Development · Art",
+    "headline": "Creative thinking.\nThoughtful solutions.",
+    "summary": "I'm Sarah, a designer, developer and artist exploring how technology and creativity can make everyday experiences better."
+  },
+  "projects": [
+    {
+      "id": "weather-match",
+      "title": "Weather Match",
+      "category": "Web application",
+      "summary": "Choose a city and discover airports around the world enjoying a similar temperature right now.",
+      "image": "/assets/uploads/screenshot-2026-11-17-150840.png",
+      "url": "https://weather-match-27c3b.web.app/",
+      "featured": true,
+      "role": "",
+      "tools": [],
+      "process": "",
+      "outcome": "",
+      "repository": ""
+    },
+    {
+      "id": "team-stride",
+      "title": "Team Stride",
+      "category": "Training application",
+      "status": "In progress",
+      "summary": "A softball training app with account sign-in to save training and connect with a team.",
+      "image": "/assets/uploads/screenshot-2026-11-16-154859.png",
+      "url": "https://teamstride-training.web.app/#overview",
+      "featured": true,
+      "role": "",
+      "tools": [],
+      "process": "",
+      "outcome": "",
+      "repository": ""
+    },
+    {
+      "id": "under-the-weather",
+      "title": "Under the Weather",
+      "category": "Website project",
+      "summary": "A multi-page website project built with HTML, CSS and JavaScript. Explore the working pages and their interactions.",
+      "image": "/assets/uploads/screenshot-2026-11-17-154944.png",
+      "url": "/web-projects/under-the-weather/index.html",
+      "featured": false,
+      "role": "",
+      "tools": ["HTML", "CSS", "JavaScript"],
+      "process": "",
+      "outcome": "",
+      "repository": ""
+    },
+    {
+      "id": "portfolio",
+      "title": "This portfolio",
+      "category": "Design & AI-assisted development",
+      "summary": "A personal portfolio that brings together my work in computer science, art and coaching, with a visual style that reflects me.",
+      "url": "/",
+      "featured": false,
+      "role": "Design direction and AI-assisted development with ChatGPT and Codex.",
+      "tools": ["HTML", "CSS", "JavaScript", "GitHub", "Cloudflare Pages", "ChatGPT", "Codex"],
+      "process": "Developed through iterative work on layout, media, authentication and deployment. Troubleshooting included publishing validation, sign-in failures and cached browser assets. The site now uses project files for updates rather than an on-site editor.",
+      "outcome": "A published portfolio with project links, an artwork gallery, embedded media, a resume and hosted website projects.",
+      "repository": "https://github.com/ricechickengames/sarah-kostuk-portfolio"
+    }
+  ]
+}
