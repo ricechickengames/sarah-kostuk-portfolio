@@ -1,0 +1,38 @@
+{
+  "id": "graphic-design",
+  "title": "Graphic Design",
+  "description": "Event posters, team graphics and custom apparel designs.",
+  "body": "A collection of graphic design for sports, events and custom apparel.",
+  "items": [
+    {
+      "src": "/assets/art-library/5f7e908ae7f8be5c-welcomeweek.png",
+      "type": "image",
+      "alt": "Welcome Week event graphic"
+    },
+    {
+      "src": "/assets/art-library/74e6c2f6813d4ef9-unity-camp.png",
+      "type": "image",
+      "alt": "Softball camp poster"
+    },
+    {
+      "src": "/assets/art-library/02214345c5c251d4-Alumni-game.png",
+      "type": "image",
+      "alt": "Alumni game poster"
+    },
+    {
+      "src": "/assets/art-library/a822d540a45d9ed9-2025-detail-sched.png",
+      "type": "image",
+      "alt": "2025 softball schedule graphic"
+    },
+    {
+      "src": "/assets/art-library/2d96b290e4d34aaa-Calgary-weekend-1-Saturday.png",
+      "type": "image",
+      "alt": "Calgary weekend game schedule"
+    },
+    {
+      "src": "/assets/art-library/0da231bab036d5b7-Screenshot-2026-11-18-115829.png",
+      "type": "image",
+      "alt": "Custom vacation T-shirt graphic"
+    }
+  ]
+}
