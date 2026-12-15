@@ -22,9 +22,9 @@
     {
       "id": "team-stride",
       "title": "Team Stride",
-      "category": "Training application",
+      "category": "AI-assisted training application",
       "status": "In progress",
-      "summary": "A softball training app with account sign-in to save training and connect with a team.",
+      "summary": "An AI-assisted softball training app with account sign-in to save training and connect with a team.",
       "image": "/assets/uploads/screenshot-2026-11-16-154859.png",
       "url": "https://teamstride-training.web.app/#overview",
       "featured": true,
@@ -43,7 +43,11 @@
       "url": "/web-projects/under-the-weather/index.html",
       "featured": false,
       "role": "",
-      "tools": ["HTML", "CSS", "JavaScript"],
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
       "process": "",
       "outcome": "",
       "repository": ""
@@ -56,7 +60,15 @@
       "url": "/",
       "featured": false,
       "role": "Design direction and AI-assisted development with ChatGPT and Codex.",
-      "tools": ["HTML", "CSS", "JavaScript", "GitHub", "Cloudflare Pages", "ChatGPT", "Codex"],
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GitHub",
+        "Cloudflare Pages",
+        "ChatGPT",
+        "Codex"
+      ],
       "process": "Developed through iterative work on layout, media, authentication and deployment. Troubleshooting included publishing validation, sign-in failures and cached browser assets. The site now uses project files for updates rather than an on-site editor.",
       "outcome": "A published portfolio with project links, an artwork gallery, embedded media, a resume and hosted website projects.",
       "repository": "https://github.com/ricechickengames/sarah-kostuk-portfolio"
