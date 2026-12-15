@@ -13,3 +13,15 @@ test('project stories display verified descriptions, escape text, and reject uns
  await vm.runInNewContext(source,{document:{querySelector:()=>app},location:{pathname:'/computer-science'},fetch:async url=>({ok:true,json:async()=>url.includes('project-details')?details:url.includes('web-projects')?[]:content}),console,URL});
  assert.match(app.innerHTML,/A &lt;project&gt;/);assert.match(app.innerHTML,/My &lt;contribution&gt;/);assert.match(app.innerHTML,/Process &amp; decisions|Process & decisions/);assert.match(app.innerHTML,/A working prototype/);assert.ok(!app.innerHTML.includes('javascript:'));assert.ok(!app.innerHTML.includes('Add your role'));
 });
+
+test('Graphic Design has its own folder and gallery, without duplicating moved artwork',async()=>{
+ const graphics=JSON.parse(fs.readFileSync('content/graphic-design.json','utf8'));
+ const art=content.categories.find(category=>category.id==='art-craft');const full=[...art.photos,...(art.galleryWall||[]),...graphics.items];
+ for(const pathname of ['/projects','/graphic-design','/art-craft']){
+  const app={innerHTML:''};
+  await vm.runInNewContext(source,{document:{querySelector:()=>app},location:{pathname},fetch:async url=>({ok:true,json:async()=>url.endsWith('graphic-design.json')?structuredClone(graphics):url.endsWith('art-media.json')?structuredClone(full):structuredClone(content)}),console,URL});
+  if(pathname==='/projects'){assert.match(app.innerHTML,/href="\/graphic-design"/);assert.match(app.innerHTML,/>Graphic Design<\/a>/)}
+  else if(pathname==='/graphic-design'){assert.match(app.innerHTML,/<h1>Graphic Design<\/h1>/);assert.equal((app.innerHTML.match(/data-photo-src=/g)||[]).length,6);assert.match(app.innerHTML,/Custom vacation T-shirt graphic/);assert.match(app.innerHTML,/photo-dialog/)}
+  else {for(const item of graphics.items)assert.ok(!app.innerHTML.includes(item.src));assert.match(app.innerHTML,/bison-painting/);assert.match(app.innerHTML,/technical-learner/)}
+ }
+});
