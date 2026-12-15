@@ -91,13 +91,17 @@ body{margin:0;color:var(--portfolio-ink);background-color:#dcacaf;background-ima
 .collections .collage{width:100%;max-width:220px;height:245px}
 .collections .project h2{font-size:28px;letter-spacing:-.5px;margin-top:23px}
 .collections .project p{font-size:13px;max-width:240px}
-.collections .project .photo{margin:0;border:3px solid #fffcf1;border-bottom-width:10px;object-fit:contain}
-.collections .project .photo:nth-of-type(1){left:-3%;right:auto;top:52px;width:34%;height:94px;transform:rotate(-4deg)}
-.collections .project .photo:nth-of-type(2){left:38%;right:auto;top:0;width:43%;height:113px;transform:rotate(4deg)}
-.collections .project .photo:nth-of-type(3){left:18%;right:auto;top:153px;width:43%;height:93px;transform:rotate(-2deg)}
-.collections .project .photo:nth-of-type(4){left:auto;right:-3%;top:170px;width:31%;height:78px;transform:rotate(8deg)}
-.collections .project .photo:nth-of-type(5){left:2%;right:auto;top:130px;width:32%;height:80px;transform:rotate(5deg)}
-.collections .project .photo:nth-of-type(6){left:auto;right:0;top:98px;width:32%;height:82px;transform:rotate(-6deg)}
+.collections .projects .project .photo{margin:0;border:3px solid #fffcf1;border-bottom-width:10px;object-fit:contain}
+.collections .projects .project .photo:nth-of-type(1){left:-3%;right:auto;top:52px;width:34%;height:94px;transform:rotate(-4deg)}
+.collections .projects .project .photo:nth-of-type(2){left:38%;right:auto;top:0;width:43%;height:113px;transform:rotate(4deg)}
+.collections .projects .project .photo:nth-of-type(3){left:18%;right:auto;top:153px;width:43%;height:93px;transform:rotate(-2deg)}
+.collections .projects .project .photo:nth-of-type(4){left:auto;right:-3%;top:170px;width:31%;height:78px;transform:rotate(8deg)}
+.collections .projects .project .photo:nth-of-type(5){left:2%;right:auto;top:130px;width:32%;height:80px;transform:rotate(5deg)}
+.collections .projects .project .photo:nth-of-type(6){left:auto;right:0;top:98px;width:32%;height:82px;transform:rotate(-6deg)}
 .collections .art-folder .photo img{object-fit:contain}
 @media(max-width:1100px){.collections .projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 65px;max-width:740px;margin-left:auto;margin-right:auto}.collections .collage{max-width:250px;height:250px}.collections .project h2{font-size:31px}}
 @media(max-width:700px){.collections .projects{grid-template-columns:1fr;gap:45px}.collections .collage{width:250px;height:250px}.collections .project p{max-width:310px}}
+
+/* Keep each collage above its title, including legacy per-folder photo positions. */
+.collections .projects .project .collage{height:275px}
+.collections .projects .project h2{margin-top:26px}
