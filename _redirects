@@ -1,4 +1,6 @@
-/edit.html /admin/ 302
-
+/admin / 302
+/admin/* / 302
+/edit / 302
+/edit.html / 302
 /subscribe / 301
 /subscribe.html / 301
