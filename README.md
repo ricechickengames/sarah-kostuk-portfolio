@@ -10,6 +10,23 @@ Make future changes in the project files, then commit them to GitHub:
 - art-library/media.json: the Art gallery media collection.
 - assets/: photos, videos, and the resume PDF.
 - project-bundles/: existing bundled HTML/CSS/JavaScript projects. The build continues to compile them and the Art collection without the CMS.
+- content/project-details.json: the introduction and individual project descriptions in the Folder studio layout.
+
+## Project descriptions
+
+In `content/project-details.json`, each project has the following sections:
+
+- `title`, `category`, `summary`: the name, kind of work and a short explanation of what the project does.
+- `image`: a screenshot path under `/assets/`.
+- `url` and `repository`: the live project and optional source-code link.
+- `featured`: show this project on the Projects landing page when true. All entries also appear on Computer Science.
+- `role`: what you personally contributed.
+- `tools`: an array of languages, platforms or tools actually used.
+- `process`: a challenge, design decision, or approach you want to explain.
+- `outcome`: the result, what you learned, and any next steps.
+- `status`: an optional label such as "In progress".
+
+Blank sections are hidden publicly. Fill them in when you are ready; no placeholder instructions appear on the live site. Keep claims factual and distinguish your contributions from AI-assisted work. The `introduction` object controls the homepage headline and short biography. Commit the updated JSON to publish it through Cloudflare Pages.
 
 Projects is the landing page, followed by About and Contact. About includes a Resume card above the biography.
 
