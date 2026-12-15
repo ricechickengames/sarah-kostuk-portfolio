@@ -105,3 +105,29 @@ body{margin:0;color:var(--portfolio-ink);background-color:#dcacaf;background-ima
 /* Keep each collage above its title, including legacy per-folder photo positions. */
 .collections .projects .project .collage{height:275px}
 .collections .projects .project h2{margin-top:26px}
+
+/* My Library: face-out covers, linen edges and quiet floating shelves. */
+.library-page{max-width:1000px}
+.library-collection{margin:0 0 55px}
+.library-collection-heading{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:25px}
+.library-collection-heading h2{font-size:35px;letter-spacing:-.6px;margin:0}
+.library-collection-heading p{font-size:13px;margin:0;color:#6b584e}
+.library-room{padding:28px 45px 35px;background:linear-gradient(135deg,#fff9efee,#f5ece0e8);border:1px solid #fffaf1;border-radius:85px 85px 8px 8px;box-shadow:0 14px 45px #71544912}
+.library-shelves{display:grid;gap:35px}
+.library-shelf-row{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:0 14px}
+.library-shelf-row:before{content:'';position:absolute;left:0;right:0;top:270px;height:15px;border-radius:3px;background:linear-gradient(#fff8e9 0 28%,#e5d9c5 30%,#f0e4d0 70%,#c3b18b 72%,#e6d7b8 85%);box-shadow:0 9px 12px #584f3c24;z-index:1}
+.library-book-slot{display:grid;grid-template-rows:270px auto;min-width:0;text-align:center}
+.library-book{--cloth:#a99098;position:relative;display:block;align-self:end;justify-self:center;width:165px;max-width:94%;height:var(--volume-height);border:0;border-left:7px solid var(--cloth);border-radius:3px 5px 4px 3px;padding:3px 5px 3px 2px;background:var(--cloth);box-shadow:inset -3px 0 0 #fff5df80,4px 3px 0 #e6ddcb,6px 7px 11px #57423930;color:#493f38;z-index:2;transition:transform .2s ease,box-shadow .2s ease}
+.library-book:before{content:'';position:absolute;left:-6px;top:17px;width:5px;height:calc(100% - 34px);border-top:1px solid #e8d6a0;border-bottom:1px solid #e8d6a0;pointer-events:none}
+.library-book:hover{transform:translateY(-7px);box-shadow:inset -3px 0 0 #fff5df80,4px 3px 0 #e6ddcb,8px 12px 18px #57423933}
+.book-jacket{display:flex;align-items:center;justify-content:center;width:100%;height:100%;overflow:hidden;background-color:var(--cloth);background-image:repeating-linear-gradient(0deg,#fff8e814 0 1px,transparent 1px 3px)}
+.library-cover-image{display:block;width:100%;height:100%;object-fit:contain;border:0}
+.linen-rose{--cloth:#ba939c}.linen-sage{--cloth:#91a294}.linen-honey{--cloth:#c3a575}.linen-lilac{--cloth:#aca0b8}.linen-blue{--cloth:#8d9fab}.linen-cream{--cloth:#d0c2a7}
+.linen-title{font:27px/1.25 'Italiana',Georgia,serif;padding:18px 9px;color:#352d28;overflow-wrap:anywhere}
+.library-book-label{padding:31px 5px 0;position:relative;z-index:2}
+.library-book-label h3{font:500 15px/1.5 'DM Sans',sans-serif;letter-spacing:0;margin:0;color:#493d38;overflow-wrap:anywhere}
+.library-book-label p{font-size:12px;line-height:1.6;margin:5px 0 0;color:#6e5d51}
+.library-hint{text-align:center;font-size:13px;line-height:1.7;margin:22px 0 0;color:#5e4d44}
+.library-empty{margin:50px 0;text-align:center;font-size:15px}
+@media(max-width:760px){.library-page{max-width:none}.library-room{padding:24px 20px 30px;border-radius:55px 55px 7px 7px}.library-shelf-row{gap:17px;padding:0 8px}.library-book{width:140px;height:calc(var(--volume-height)*.85)}.library-book-slot{grid-template-rows:235px auto}.library-shelf-row:before{top:235px}.library-collection-heading h2{font-size:29px}.library-collection-heading p{font-size:12px}}
+@media(max-width:600px){.site-header{align-items:flex-start;flex-direction:column;gap:16px}.site-header nav{width:100%;justify-content:space-between;gap:12px}.library-collection-heading{align-items:flex-start;flex-direction:column;gap:7px}.library-room{padding:20px 12px 25px;border-radius:35px 35px 7px 7px}.library-shelves{gap:28px}.library-shelf-row{gap:14px;padding:0 5px}.library-book{width:105px;max-width:100%;height:calc(var(--volume-height)*.69);border-left-width:5px;padding-right:4px}.library-book:before{left:-4px;width:3px}.library-book-slot{grid-template-rows:185px auto}.library-shelf-row:before{top:185px;height:12px}.library-book-label{padding:27px 0 0}.library-book-label h3{font-size:13px}.library-book-label p{font-size:11px}.linen-title{font-size:22px;padding:10px 5px}}

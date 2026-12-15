@@ -31,4 +31,6 @@ Blank sections are hidden publicly. Fill them in when you are ready; no placehol
 
 Projects is the landing page, followed by About and Contact. About includes a Resume card above the biography.
 
+My Library lives at `/my-library`, with its own navigation link. Books and cover images still come from the `books` array in `content/portfolio.json`. The Projects page no longer displays the bookshelf. The new shelf uses code-drawn floating boards and linen-style book edges around the existing covers; selecting a book opens its cover at full size.
+
 The old admin/ sources remain in the repository for reference, but the build excludes that directory and clears copies left by previous builds. OAuth credentials are no longer used by the site. No editor configuration or scripts are published.
