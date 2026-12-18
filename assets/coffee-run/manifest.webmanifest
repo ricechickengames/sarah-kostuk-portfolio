@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Coffee Run — Retro Roast",
+  "short_name": "Coffee Run",
+  "description": "A retro endless runner. Collect coffee beans, unlock runners, and outrun the daily grind.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9edcf",
+  "theme_color": "#633522",
+  "orientation": "any",
+  "lang": "en",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
