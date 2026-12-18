@@ -35,6 +35,26 @@
       "repository": ""
     },
     {
+      "id": "coffee-run",
+      "title": "Coffee Run — Retro Roast",
+      "category": "Browser game",
+      "summary": "A coffee-themed endless runner with three-lane dodging, jumping and sliding. Collect beans, unlock runners and accessories, explore six worlds, and complete daily goals.",
+      "image": "/assets/coffee-run/icons/icon-512.png",
+      "url": "https://sarah-kostuk-portfolio.pages.dev/assets/coffee-run/index.html",
+      "featured": false,
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Canvas",
+        "Progressive Web App"
+      ],
+      "role": "",
+      "process": "",
+      "outcome": "Playable in the browser with keyboard and touch controls. Progress is saved on the player’s device.",
+      "repository": ""
+    },
+    {
       "id": "under-the-weather",
       "title": "Under the Weather",
       "category": "Website project",
