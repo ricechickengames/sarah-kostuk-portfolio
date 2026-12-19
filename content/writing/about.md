@@ -2,7 +2,7 @@ Hi, I'm Sarah!
 
 Designer, developer, artist, coach, and lifelong learner.
 
-I'm Sarah Kostuk, a creative and detail-oriented designer based in Saskatoon, Saskatchewan. I'm passionate about bringing together technology, creativity, and problem-solving to develop meaningful, functional, and user-friendly digital experiences.
+I'm Sarah Kostuk, a creative and detail-oriented designer based in Saskatoon, Saskatchewan. I'm passionate about bringing technology, creativity, and problem-solving together to develop meaningful, functional, and user-friendly digital experiences.
 My interests span software development, interactive systems design, programming, user experience, graphic design, and digital art. I enjoy exploring how different disciplines connect and how thoughtful design can make information more accessible, experiences more enjoyable, and ideas easier to communicate.
 Whether I'm creating digital artwork, designing a website, developing an application, or organizing a softball practice, I draw on the same combination of creativity, analytical thinking, organization, and problem-solving. My background in computer science helps me approach challenges logically, while my experience with design thinking helps me work efficiently, think creatively, and consider different perspectives. Coaching has strengthened my ability to communicate ideas, adapt to different needs, and turn plans into action. Together, these skills shape how I approach every project, from identifying a problem and exploring possible solutions to experimenting and refining ideas.
 
@@ -24,10 +24,10 @@ Through my education and personal projects, I've gained experience working with 
 
 While art and technology are important parts of my life, softball has played an equally significant role in shaping who I am.
 I've been involved in the softball community for many years, and what began as a love for the sport has grown into a passion for coaching and helping others develop their skills and confidence.
-I currently serve as an Associate Coach and Student Group President with the University of Saskatchewan Women's Softball Team. In these roles, I contribute to practice planning, player development, team activities, fundraising, social media, and skills camp organisation.
-I've also spent years coaching and instructing younger athletes, from introducing children to the fundamentals of softball to working with competitive players on more advanced skills and strategies.
+I currently serve as an Associate Coach and Student Group President with the University of Saskatchewan Women's Softball Team. In these roles, I contribute to practice planning, player development, team activities, fundraising, social media, and skills camp organization.
+I've also spent years coaching and instructing younger athletes, from introducing children to the fundamentals of softball to working with collegiate athletes on advanced skills and strategies.
 In 2026, I became a Softball Saskatchewan Learning Facilitator, providing coach education and helping beginner softball coaches develop their knowledge and teaching skills.
-One of the most rewarding parts of coaching is watching athletes grow, not only in their technical abilities but also in their confidence, independence, and understanding of teamwork.
+One of the most rewarding parts of coaching is watching athletes grow, not only in their technical abilities but also in their confidence, independence, and understanding of the game.
 Coaching has taught me the importance of communication, preparation, adaptability, patience, and attention to detail. It has also shown me how much thoughtful planning and a positive environment can impact someone's experience and development.
 
 ## How Coaching Influences My Creative Work
