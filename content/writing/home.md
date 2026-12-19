@@ -13,4 +13,4 @@ Always curious. Always creating.
 
 ## About preview
 
-Studying Interactive Systems Design and Studio Art at the University of Saskatchewan, with an interest in where creativity, technology, and people interact.
+Studying Interactive Systems Design and Studio Art at the University of Saskatchewan.
