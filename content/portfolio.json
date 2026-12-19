@@ -25,16 +25,7 @@
           "y": 100
         }
       ],
-      "files": [
-        {
-          "name": "Weather Match",
-          "src": "https://weather-match-27c3b.web.app/"
-        },
-        {
-          "name": "Team Stride",
-          "src": "https://teamstride-training.web.app/#overview"
-        }
-      ],
+      "files": [],
       "galleryWall": [
         {
           "src": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=500&q=85",
@@ -84,9 +75,6 @@
           "x": 50,
           "y": 50
         }
-      ],
-      "projectEntries": [
-        {}
       ],
       "textFile": "writing/computer-science.md"
     },
@@ -362,24 +350,10 @@
           "y": 50
         }
       ],
-      "projectEntries": [
-        {
-          "title": "Weather Match",
-          "url": "https://weather-match-27c3b.web.app/",
-          "descriptionFile": true
-        },
-        {
-          "title": "Team Stride",
-          "url": "https://teamstride-training.web.app/#overview",
-          "descriptionFile": true
-        }
-      ],
       "textFile": "writing/softball.md"
     }
   ],
   "email": "skostuk@outlook.com",
-  "subscribe": "Add your newsletter or updates link using the edit screen.",
-  "subscribeUrl": "",
   "books": [
     {
       "color": "blue",
