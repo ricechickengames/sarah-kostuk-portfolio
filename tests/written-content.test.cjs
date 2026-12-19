@@ -32,7 +32,7 @@ test('Softball renders its full editable coaching history with safe headings, li
  assert.match(app.innerHTML,/<h3>University of Saskatchewan/);assert.match(app.innerHTML,/<ul><li>/);assert.match(app.innerHTML,/Standards of Elite Infield Players/);assert.match(app.innerHTML,/href="https:\/\/www.sasasoftball.ca\/content\/u-of-s-history"/);
  assert.ok(!app.innerHTML.includes('<script>'));assert.ok(!app.innerHTML.includes('href="javascript:'));assert.ok(!app.innerHTML.includes('## Link 1'));
  const resourceLink=app.innerHTML.indexOf('href="/assets/coaching/standards-of-elite-infield-players.pdf"');
- assert.ok(resourceLink>=0&&resourceLink<app.innerHTML.indexOf('<h2>Coaching experience</h2>'));
+ assert.ok(resourceLink>=0&&resourceLink<app.innerHTML.indexOf('<h2>Experience</h2>'));
  assert.equal((app.innerHTML.match(/href="\/assets\/coaching\/standards-of-elite-infield-players.pdf"/g)||[]).length,1);
  assert.ok(!app.innerHTML.includes('images.unsplash.com'));
 });
