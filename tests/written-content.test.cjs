@@ -31,6 +31,10 @@ test('Softball renders its full editable coaching history with safe headings, li
  for(const section of ['University of Saskatchewan Women’s Softball','Coach Education','Skill Instruction','High-Performance Program','SMSL Learn to Play Softball','Coaching qualifications','Playing experience','Coaching resources'])assert.ok(app.innerHTML.includes(section),section);
  assert.match(app.innerHTML,/<h3>University of Saskatchewan/);assert.match(app.innerHTML,/<ul><li>/);assert.match(app.innerHTML,/Standards of Elite Infield Players/);assert.match(app.innerHTML,/href="https:\/\/www.sasasoftball.ca\/content\/u-of-s-history"/);
  assert.ok(!app.innerHTML.includes('<script>'));assert.ok(!app.innerHTML.includes('href="javascript:'));assert.ok(!app.innerHTML.includes('## Link 1'));
+ const resourceLink=app.innerHTML.indexOf('href="/assets/coaching/standards-of-elite-infield-players.pdf"');
+ assert.ok(resourceLink>=0&&resourceLink<app.innerHTML.indexOf('<h2>Coaching experience</h2>'));
+ assert.equal((app.innerHTML.match(/href="\/assets\/coaching\/standards-of-elite-infield-players.pdf"/g)||[]).length,1);
+ assert.ok(!app.innerHTML.includes('images.unsplash.com'));
 });
 test('the homepage keeps a single divider above the footer',()=>{
  const css=fs.readFileSync('style.css','utf8');
