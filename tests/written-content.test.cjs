@@ -24,3 +24,17 @@ test('missing, duplicated, or misspelled sections stop a broken text edit from p
  assert.throws(()=>sections('## Summry\nHello',['Summary'],'project.md'),/Unknown/);
  assert.throws(()=>readWriting(path.resolve('.'),'../app.js'),/Invalid writing file/);
 });
+test('Softball renders its full editable coaching history with safe headings, lists, and resources',async()=>{
+ const vm=require('node:vm'),{portfolio,details,graphics}=loadWrittenContent(path.resolve('.'));
+ const app={innerHTML:''};portfolio.categories.find(c=>c.id==='softball').body+='\n\n<script>unsafe()</script>\n\n[Unsafe](javascript:alert(1))';
+ await vm.runInNewContext(fs.readFileSync('app.js','utf8'),{document:{querySelector:()=>app},location:{pathname:'/softball'},fetch:async url=>({ok:true,json:async()=>url.includes('project-details')?details:url.includes('graphic-design')?graphics:url.includes('art-media')?[]:portfolio}),console,URL});
+ for(const section of ['University of Saskatchewan Women’s Softball','Coach Education','Skill Instruction','High-Performance Program','SMSL Learn to Play Softball','Coaching qualifications','Playing experience','Coaching resources'])assert.ok(app.innerHTML.includes(section),section);
+ assert.match(app.innerHTML,/<h3>University of Saskatchewan/);assert.match(app.innerHTML,/<ul><li>/);assert.match(app.innerHTML,/Standards of Elite Infield Players/);assert.match(app.innerHTML,/href="https:\/\/www.sasasoftball.ca\/content\/u-of-s-history"/);
+ assert.ok(!app.innerHTML.includes('<script>'));assert.ok(!app.innerHTML.includes('href="javascript:'));assert.ok(!app.innerHTML.includes('## Link 1'));
+});
+test('the homepage keeps a single divider above the footer',()=>{
+ const css=fs.readFileSync('style.css','utf8');
+ const rules=[...css.matchAll(/\.about-teaser\{([^}]+)\}/g)].map(m=>m[1]);
+ assert.ok(rules.some(rule=>/(?:^|;)border-bottom:0(?:;|$)/.test(rule)));
+ assert.ok(!rules.some(rule=>/border-bottom:1px/.test(rule)));
+});
