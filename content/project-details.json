@@ -1,48 +1,39 @@
 {
   "introduction": {
     "eyebrow": "Design · Development · Art",
-    "headline": "Creative thinking.\nThoughtful solutions.",
-    "summary": "I'm Sarah, a designer, developer, and artist exploring how technology and creativity can make everyday experiences better."
+    "textFile": "writing/home.md"
   },
   "projects": [
     {
       "id": "weather-match",
       "title": "Weather Match",
       "category": "Web application",
-      "summary": "Choose a city and discover airports around the world enjoying a similar temperature right now.",
       "image": "/assets/uploads/screenshot-2026-11-17-150840.png",
       "url": "https://weather-match-27c3b.web.app/",
       "featured": true,
-      "role": "",
       "tools": [],
-      "process": "",
-      "outcome": "",
-      "repository": ""
+      "repository": "",
+      "textFile": "writing/project-weather-match.md"
     },
     {
       "id": "team-stride",
       "title": "Team Stride",
       "category": "AI-assisted training application",
       "status": "In progress",
-      "summary": "An AI-assisted softball training app with account sign-in to save training and connect with a team.",
       "image": "/assets/uploads/screenshot-2026-11-16-154859.png",
       "url": "https://teamstride-training.web.app/#overview",
       "featured": true,
-      "role": "",
       "tools": [],
-      "process": "",
-      "outcome": "",
-      "repository": ""
+      "repository": "",
+      "textFile": "writing/project-team-stride.md"
     },
     {
       "id": "citrus",
       "title": "Citrus",
       "category": "Shared grocery-list application",
-      "summary": "A family grocery-list app for keeping shopping organised across devices. Group items by store and category, mark priorities, and check off groceries as you shop.",
       "image": "/assets/citrus/preview.png",
       "url": "https://citrus-grocery-list.netlify.app/",
       "featured": false,
-      "role": "",
       "tools": [
         "HTML",
         "CSS",
@@ -50,15 +41,13 @@
         "Netlify",
         "Progressive Web App"
       ],
-      "process": "The app brings shared lists, store filters, and shopping progress into one mobile-friendly interface. Offline changes are queued for syncing when the app reconnects.",
-      "outcome": "A published web app with shared family access and installable mobile-app support. Family access is required to use the lists.",
-      "repository": ""
+      "repository": "",
+      "textFile": "writing/project-citrus.md"
     },
     {
       "id": "coffee-run",
       "title": "Coffee Run — Retro Roast",
       "category": "Browser game",
-      "summary": "A coffee-themed endless runner with three-lane dodging, jumping, and sliding. Collect beans, unlock runners and accessories, explore six worlds, and complete daily goals.",
       "image": "/assets/coffee-run/portfolio-depresso.png",
       "url": "https://sarah-kostuk-portfolio.pages.dev/assets/coffee-run/index.html",
       "featured": false,
@@ -69,37 +58,30 @@
         "Canvas",
         "Progressive Web App"
       ],
-      "role": "",
-      "process": "",
-      "outcome": "Playable in the browser with keyboard and touch controls. Progress is saved on the player’s device.",
-      "repository": ""
+      "repository": "",
+      "textFile": "writing/project-coffee-run.md"
     },
     {
       "id": "under-the-weather",
       "title": "Under the Weather",
       "category": "Website project",
-      "summary": "A multi-page website project built with HTML, CSS, and JavaScript. Explore the working pages and their interactions.",
       "image": "/assets/uploads/screenshot-2026-11-17-154944.png",
       "url": "/web-projects/under-the-weather/index.html",
       "featured": false,
-      "role": "",
       "tools": [
         "HTML",
         "CSS",
         "JavaScript"
       ],
-      "process": "",
-      "outcome": "",
-      "repository": ""
+      "repository": "",
+      "textFile": "writing/project-under-the-weather.md"
     },
     {
       "id": "portfolio",
       "title": "This portfolio",
       "category": "Design & AI-assisted development",
-      "summary": "A personal portfolio that brings together my work in computer science, art, and coaching, with a visual style that reflects me.",
       "url": "/",
       "featured": false,
-      "role": "Design direction and AI-assisted development with ChatGPT and Codex.",
       "tools": [
         "HTML",
         "CSS",
@@ -109,9 +91,8 @@
         "ChatGPT",
         "Codex"
       ],
-      "process": "Developed through iterative work on layout, media, authentication, and deployment. Troubleshooting included publishing validation, sign-in failures, and cached browser assets. The site now uses project files for updates rather than an on-site editor.",
-      "outcome": "A published portfolio with project links, an artwork gallery, embedded media, a resume, and hosted website projects.",
-      "repository": "https://github.com/ricechickengames/sarah-kostuk-portfolio"
+      "repository": "https://github.com/ricechickengames/sarah-kostuk-portfolio",
+      "textFile": "writing/project-portfolio.md"
     }
   ]
 }
