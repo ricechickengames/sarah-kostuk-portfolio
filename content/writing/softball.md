@@ -75,10 +75,4 @@ Assistant Coach · approximately 2013–2014
 - **Saskatoon Synergy · 2018–2024:** club softball experience at shortstop.
 - **Saskatoon Stealth · 2025–2027:** helped form a new club team.
 
-### Coaching resources
 
-Technical materials I have written to support player development.
-
-Standards of Elite Infield Players
-
-Fielding manual · PDF
