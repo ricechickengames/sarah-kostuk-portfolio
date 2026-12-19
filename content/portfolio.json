@@ -299,57 +299,13 @@
           "label": "2024 coach"
         }
       ],
-      "files": [],
-      "galleryWall": [
+      "files": [
         {
-          "src": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=500&q=85",
-          "alt": "Softball gallery photo 1",
-          "caption": "",
-          "size": "large",
-          "x": 50,
-          "y": 50
-        },
-        {
-          "src": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=500&q=85",
-          "alt": "Softball gallery photo 2",
-          "caption": "",
-          "size": "portrait",
-          "x": 50,
-          "y": 50
-        },
-        {
-          "src": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=500&q=85",
-          "alt": "Softball gallery photo 3",
-          "caption": "",
-          "size": "square",
-          "x": 50,
-          "y": 50
-        },
-        {
-          "src": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=500&q=85",
-          "alt": "Softball gallery photo 4",
-          "caption": "",
-          "size": "small",
-          "x": 50,
-          "y": 50
-        },
-        {
-          "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=500&q=85",
-          "alt": "Softball gallery photo 5",
-          "caption": "",
-          "size": "wide",
-          "x": 50,
-          "y": 50
-        },
-        {
-          "src": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=500&q=85",
-          "alt": "Softball gallery photo 6",
-          "caption": "",
-          "size": "medium",
-          "x": 50,
-          "y": 50
+          "name": "Standards of Elite Infield Players",
+          "src": "/assets/coaching/standards-of-elite-infield-players.pdf"
         }
       ],
+      "galleryWall": [],
       "textFile": "writing/softball.md"
     }
   ],
