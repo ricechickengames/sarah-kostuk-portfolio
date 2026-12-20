@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coffee Run — Retro Roast</title>
+<meta name="theme-color" content="#633522">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Coffee Run">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell" id="appShell" data-screen="menu">
+  <header><div class="wordmark">COFFEE<span>RUN!</span></div><div class="edition">RETRO ROAST</div><button id="sound" class="small" aria-label="Toggle sound" aria-pressed="false">Sound: off</button></header>
+  <main>
+    <section class="machine" aria-label="Coffee Run arcade">
+      <div class="marquee"><span id="worldLabel">RETRO CAFÉ</span><span id="roast">LIGHT ROAST</span></div>
+      <div class="stage" id="stage">
+        <canvas id="game" width="540" height="680" aria-label="Three-lane retro coffee themed endless runner"></canvas>
+        <div class="hud"><div><small>SCORE</small><strong id="score">00000</strong></div><div><small>BEANS</small><strong id="beans">0</strong><small id="streak"></small></div><button class="pause small" id="pause" aria-label="Pause game">Ⅱ</button></div>
+        <div id="powerHud" class="power-hud" hidden></div>
+        <div id="guide" class="guide" role="status" hidden></div>
+        <div id="countdown" class="countdown" role="status" hidden></div>
+        <div class="overlay" id="overlay">
+          <div class="ticket" id="mainTicket"><div class="ticket-top" id="ticketTop">LEVEL 1 · TRAINEE</div><div id="menuArt" class="menu-art"><canvas id="mascot" width="220" height="146" aria-label="Depresso the coffee cup mascot"></canvas></div><h1 id="title">Coffee<br><em>Run!</em></h1><p id="subtitle">More espresso. Less depresso.</p><div id="result" class="result" hidden></div><div id="runProgress" class="run-progress" hidden></div><button id="play" class="primary">Start run</button><button id="tutorial" class="link">Practice controls</button><button id="home" class="secondary" hidden>Back to the café</button><button id="missionShortcut" data-panel="goals" class="link" hidden>View goals</button>
+          <nav id="homeNav" class="home-nav" aria-label="Game menu"><button data-panel="characters"><span class="nav-icon">☕</span><span>Runners</span></button><button data-panel="shop"><span class="nav-icon">◈</span><span>Shop <small id="homeWallet">0</small></span></button><button data-panel="worlds"><span class="nav-icon">◉</span><span>Worlds</span></button><button data-panel="stats"><span class="nav-icon">▥</span><span>Stats</span></button><button data-panel="settings"><span class="nav-icon">⚙</span><span>Settings</span></button><button data-panel="goals"><span class="nav-icon">★</span><span>Goals <small id="goalBadge" hidden>0</small></span></button></nav><p class="micro" id="quip">Running from your responsibilities since Monday.</p></div>
+          <section id="panel" class="menu-panel" hidden aria-label="Game menu">
+            <div class="panel-head"><button id="panelBack" aria-label="Back to home" class="small">← Home</button><h2 id="panelTitle"></h2></div>
+            <div id="characterPanel" hidden>
+              <p class="panel-caption">Pick an owned runner. All runners play the same.</p>
+              <div class="character-grid">
+                <button class="character-card" data-character="depresso" aria-pressed="true"><canvas id="avatar-depresso" width="120" height="100" aria-hidden="true"></canvas><b>Depresso</b><small>Original roast</small></button>
+                <button class="character-card" data-character="matcha" aria-pressed="false"><canvas id="avatar-matcha" width="120" height="100" aria-hidden="true"></canvas><b>Matcha Madness</b><small>Green machine</small></button>
+                <button class="character-card" data-character="cold" aria-pressed="false"><canvas id="avatar-cold" width="120" height="100" aria-hidden="true"></canvas><b>Cold Brew</b><small>Too cool</small></button>
+                <button class="character-card" data-character="double" aria-pressed="false"><canvas id="avatar-double" width="120" height="100" aria-hidden="true"></canvas><b>Double Shot</b><small>Extra energy</small></button>
+                <button class="character-card" data-character="decaf" aria-pressed="false" hidden><canvas id="avatar-decaf" width="120" height="100" aria-hidden="true"></canvas><b>Decaf</b><small>Quiet chaos</small></button>
+                <button class="character-card" data-character="mocha" aria-pressed="false" hidden><canvas id="avatar-mocha" width="120" height="100" aria-hidden="true"></canvas><b>Mocha Mojo</b><small>Chocolate mood</small></button>
+                <button class="character-card" data-character="latte" aria-pressed="false" hidden><canvas id="avatar-latte" width="120" height="100" aria-hidden="true"></canvas><b>Spresso Yourself</b><small>Foamy artist</small></button>
+                <button class="character-card" data-character="chai" aria-pressed="false" hidden><canvas id="avatar-chai" width="120" height="100" aria-hidden="true"></canvas><b>Chai Five</b><small>Spiced ceramic</small></button>
+                <button class="character-card" data-character="pumpkin" aria-pressed="false" hidden><canvas id="avatar-pumpkin" width="120" height="100" aria-hidden="true"></canvas><b>Pumpkin Spice</b><small>Autumn favorite</small></button>
+                <button class="character-card" data-character="berry" aria-pressed="false" hidden><canvas id="avatar-berry" width="120" height="100" aria-hidden="true"></canvas><b>Berry Brew</b><small>Sweet and bold</small></button>
+                <button class="character-card" data-character="mint" aria-pressed="false" hidden><canvas id="avatar-mint" width="120" height="100" aria-hidden="true"></canvas><b>Mint Condition</b><small>Fresh vibes</small></button>
+                <button class="character-card" data-character="midnight" aria-pressed="false" hidden><canvas id="avatar-midnight" width="120" height="100" aria-hidden="true"></canvas><b>Midnight Roast</b><small>Night owl</small></button>
+                <button class="character-card" data-character="gold" aria-pressed="false" hidden><canvas id="avatar-gold" width="120" height="100" aria-hidden="true"></canvas><b>Golden Bean</b><small>Rare roast</small></button>
+              </div>
+              <button class="small panel-action" data-panel="shop">Unlock more in the shop</button>
+              <p class="selection-status" id="selectedName" role="status"></p>
+            </div>
+            <div id="shopPanel" hidden>
+              <div class="wallet"><span>BEAN BALANCE</span><strong id="shopWallet">0</strong></div>
+              <div class="shop-tabs" role="group" aria-label="Shop categories"><button id="shopRunners" aria-pressed="true">Runners</button><button id="shopAccessories" aria-pressed="false">Accessories</button></div>
+              <div id="shopRunnerItems" class="shop-grid">
+                <article class="shop-item"><canvas id="shop-decaf" width="120" height="100" aria-hidden="true"></canvas><b>Decaf</b><button data-buy="decaf">25 beans</button></article>
+                <article class="shop-item"><canvas id="shop-mocha" width="120" height="100" aria-hidden="true"></canvas><b>Mocha Mojo</b><button data-buy="mocha">50 beans</button></article>
+                <article class="shop-item"><canvas id="shop-latte" width="120" height="100" aria-hidden="true"></canvas><b>Spresso Yourself</b><button data-buy="latte">90 beans</button></article>
+                <article class="shop-item"><canvas id="shop-chai" width="120" height="100" aria-hidden="true"></canvas><b>Chai Five</b><button data-buy="chai">35 beans</button></article>
+                <article class="shop-item"><canvas id="shop-pumpkin" width="120" height="100" aria-hidden="true"></canvas><b>Pumpkin Spice</b><button data-buy="pumpkin">65 beans</button></article>
+                <article class="shop-item"><canvas id="shop-berry" width="120" height="100" aria-hidden="true"></canvas><b>Berry Brew</b><button data-buy="berry">110 beans</button></article>
+                <article class="shop-item"><canvas id="shop-mint" width="120" height="100" aria-hidden="true"></canvas><b>Mint Condition</b><button data-buy="mint">150 beans</button></article>
+                <article class="shop-item"><canvas id="shop-midnight" width="120" height="100" aria-hidden="true"></canvas><b>Midnight Roast</b><button data-buy="midnight">220 beans</button></article>
+                <article class="shop-item"><canvas id="shop-gold" width="120" height="100" aria-hidden="true"></canvas><b>Golden Bean</b><button data-buy="gold">350 beans</button></article>
+              </div>
+              <div id="shopAccessoryItems" class="shop-grid" hidden>
+                <article class="shop-item"><canvas id="shop-cap" width="120" height="100" aria-hidden="true"></canvas><b>Barista Cap</b><button data-buy="cap">15 beans</button></article>
+                <article class="shop-item"><canvas id="shop-glasses" width="120" height="100" aria-hidden="true"></canvas><b>Cool Shades</b><button data-buy="glasses">30 beans</button></article>
+                <article class="shop-item"><canvas id="shop-bow" width="120" height="100" aria-hidden="true"></canvas><b>Bow Tie</b><button data-buy="bow">60 beans</button></article>
+                <button class="small panel-action" id="removeAccessory">Remove accessory</button>
+              </div>
+              <p id="shopStatus" class="selection-status" role="status"></p>
+              <p class="panel-caption">Earn beans from runs, goals and level-ups. Cosmetics are permanent; no real-money purchases.</p>
+            </div>
+            <div id="worldsPanel" hidden>
+              <p class="panel-caption">Choose your starting location. The route changes every 20 seconds.</p>
+              <div class="world-grid">
+                <button class="world-card" data-world="cafe" aria-pressed="true"><canvas id="world-cafe" width="160" height="90" aria-hidden="true"></canvas><b>Retro Café</b></button>
+                <button class="world-card" data-world="city" aria-pressed="false"><canvas id="world-city" width="160" height="90" aria-hidden="true"></canvas><b>Downtown</b></button>
+                <button class="world-card" data-world="office" aria-pressed="false"><canvas id="world-office" width="160" height="90" aria-hidden="true"></canvas><b>Office</b></button>
+                <button class="world-card" data-world="campus" aria-pressed="false"><canvas id="world-campus" width="160" height="90" aria-hidden="true"></canvas><b>University</b></button>
+                <button class="world-card" data-world="roastery" aria-pressed="false"><canvas id="world-roastery" width="160" height="90" aria-hidden="true"></canvas><b>Roastery</b></button>
+                <button class="world-card" data-world="drive" aria-pressed="false"><canvas id="world-drive" width="160" height="90" aria-hidden="true"></canvas><b>Drive-Thru</b></button>
+              </div>
+              <p id="worldStatus" class="selection-status" role="status"></p>
+            </div>
+            <div id="statsPanel" hidden>
+              <div class="career-grid">
+                <div><small>BEST SCORE</small><strong id="careerBest">0</strong></div>
+                <div><small>LIFETIME BEANS</small><strong id="careerBeans">0</strong></div>
+                <div><small>FINISHED RUNS</small><strong id="careerRuns">0</strong></div>
+                <div><small>LONGEST RUN</small><strong id="careerLongest">0s</strong></div>
+                <div><small>BEST STREAK</small><strong id="careerStreak">0</strong></div>
+                <div><small>TIME PLAYED</small><strong id="careerTime">0s</strong></div>
+              </div>
+              <h3>Recent runs</h3><div id="recentRuns" class="recent-runs"></div>
+              <p class="panel-caption">Lifetime beans count collected beans before spending. Goal rewards also add to your wallet.</p>
+            </div>
+            <div id="goalsPanel" hidden>
+              <div class="level-card">
+                <div class="level-heading"><strong id="playerLevel">Level 1</strong><span id="playerRank">Trainee</span></div>
+                <progress id="xpBar" max="100" value="0" aria-label="Experience toward next level"></progress>
+                <div class="xp-label"><span id="xpText">0 / 100 XP</span><span id="totalXP">0 lifetime XP</span></div>
+              </div>
+              <div class="shop-tabs goal-tabs" role="group" aria-label="Goal categories"><button id="dailyTab" aria-pressed="true">Daily missions</button><button id="achievementTab" aria-pressed="false">Achievements</button></div>
+              <div id="dailyGoals"><div class="goal-summary"><b id="dailySummary">0 / 3 complete</b><small id="dailyReset">Resets at local midnight</small></div><div id="dailyList" class="goal-list"></div></div>
+              <div id="achievementGoals" hidden><div class="goal-summary"><b id="achievementSummary">0 unlocked</b><small>Permanent milestones</small></div><div id="achievementList" class="goal-list"></div></div>
+              <p id="goalStatus" class="selection-status" role="status"></p>
+              <p class="panel-caption">Run progress is banked when a run ends. Claim completed goals before daily reset.</p>
+            </div>
+            <div id="settingsPanel" hidden>
+              <div class="settings-row"><div><b>Sound effects</b><small>Arcade sounds and pickups</small></div><button id="settingSound" class="toggle" role="switch" aria-label="Sound effects" aria-checked="false">Off</button></div>
+              <div class="settings-row"><div><b>Reduced effects</b><small>Less animation and fewer particles</small></div><button id="settingMotion" class="toggle" role="switch" aria-label="Reduced effects" aria-checked="false">Off</button></div>
+              <div class="settings-row" id="vibrationRow"><div><b>Vibration</b><small>Brief feedback on supported phones</small></div><button id="settingVibration" class="toggle" role="switch" aria-label="Vibration" aria-checked="false">Off</button></div>
+              <div class="app-settings"><h3>Mobile app</h3><p id="offlineStatus" role="status">Checking offline availability…</p><div class="app-actions"><button class="primary" id="installApp">How to install</button><button class="small" id="updateApp" hidden>Check for updates</button></div><p id="installStatus" class="panel-caption" role="status">Install from your browser for a home-screen shortcut.</p></div>
+              <p class="panel-caption">Preferences and progress are saved in this browser.</p>
+            </div>
+          </section>
+        </div>
+        <div class="meter"><div class="meter-label"><span>CAFFEINE</span><span id="status">Suspiciously functional</span></div><div class="meter-track"><div id="fill"></div></div></div>
+      </div>
+      <div class="controls" aria-label="Game controls"><button data-action="left" aria-label="Move left">← <small>LEFT</small></button><button data-action="jump" aria-label="Jump">↑ <small>JUMP</small></button><button data-action="right" aria-label="Move right">→ <small>RIGHT</small></button></div>
+    </section>
+    <aside>
+      <div class="side-head"><h2>Your <em>run.</em></h2></div>
+      <div class="stats"><div><small>PERSONAL BEST</small><strong id="best">0</strong></div><div><small>LIFETIME BEANS</small><strong id="bank">0</strong></div><div><small>AVAILABLE BEANS</small><strong id="wallet">0</strong></div><div><small>PLAYER LEVEL</small><strong id="asideLevel">1</strong></div></div>
+      <div class="instructions"><h3>Survival guide</h3><div><kbd>←</kbd><kbd>→</kbd><span>Switch lanes</span></div><div><kbd>↑</kbd><span>Jump over spills and stools</span></div><div><kbd>P</kbd><span>Take a mental break</span></div><p>On mobile, swipe left or right to change lanes and tap the game screen to jump.</p></div>
+      <div class="note"><span>✦</span><div><b>Grounds for concern</b><p>Collect golden espresso shots to refill your caffeine. Collect consecutive beans for score multipliers. Pick up a shield, bean magnet, or double-score boost for an advantage.</p></div></div>
+      
+    </aside>
+  </main>
+</div>
+<script src="game.js"></script>
+<script src="pwa.js"></script>
+</body>
+</html>

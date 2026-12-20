@@ -1,0 +1,36 @@
+COFFEE RUN — RETRO ROAST | PORTFOLIO UPDATE (V7.3)
+
+This package contains the latest playable game, prepared for your existing
+ricechickengames/sarah-kostuk-portfolio GitHub repository.
+
+INSTALL IN YOUR EXISTING PORTFOLIO
+1. Extract the ZIP on your computer. Do not upload the ZIP itself.
+2. Open the local sarah-kostuk-portfolio repository in VS Code.
+3. Merge the extracted assets/coffee-run directory into the repository's existing
+   assets/coffee-run directory, replacing matching game files.
+   IMPORTANT: Keep the existing portfolio-depresso.png image and any other files
+   that are not included in this package. Your project listing already refers to
+   that image and the existing game URL.
+4. From the portfolio root, run npm run check and npm run build.
+5. Commit and push the changed game files to GitHub's main branch.
+   Cloudflare Pages is configured to build from main.
+6. Check https://sarah-kostuk-portfolio.pages.dev/assets/coffee-run/
+   for the updated game. If an installed copy shows the older version, use
+   Settings > Mobile app > Update app and restart the app.
+
+ALTERNATIVE: GITHUB WEBSITE
+Navigate to the repository's assets/coffee-run directory, use Add file >
+Upload files and upload the extracted game files (not the ZIP). Keep the
+icons inside the existing icons directory, and preserve the portfolio image.
+Commit the files to main (or open a pull request and merge it).
+Repository: https://github.com/ricechickengames/sarah-kostuk-portfolio
+
+WHAT IS INCLUDED
+Tap the screen to jump, swipe left/right to switch lanes, three-second resume
+countdown, return-to-cafe after game over, 13 runners, larger golden beans and
+obstacles, and mobile installation/offline functionality. No API keys,
+credentials, dependencies, or ChatGPT-specific hosting files are included.
+
+The demo is already listed in the portfolio, so no project listing changes
+are needed to replace the gameplay. This ZIP does not change the private
+ChatGPT-hosted copy. Local and portfolio-hosted browser progress are separate.
