@@ -72,7 +72,7 @@
   .controls [data-action="left"] { grid-area:1/1; }
   .controls [data-action="right"] { grid-area:1/2; }
   .controls [data-action="jump"] { grid-area:2/1; }
-  .controls [data-action="slide"] { grid-area:2/2; }
+
   .overlay { inset:0; padding:6px; }
   .ticket { width:min(100%,320px); padding:0 10px 5px; }
   .ticket:before { height:8px; margin:0 -10px 4px; }
@@ -315,7 +315,7 @@ main { grid-template-columns:minmax(0,580px) minmax(230px,1fr); gap:30px; }
 .home-nav button small { font-size:10px; background:var(--espresso); color:var(--cream); }
 .controls { padding:8px; gap:7px; grid-template-columns:repeat(4,minmax(0,1fr)); }
 .controls button { border:2px solid var(--ink); border-radius:11px; min-height:57px; background:#f4ddb2; color:var(--ink); box-shadow:0 3px 0 #76523e; font-size:27px; }
-.controls button[data-action="jump"],.controls button[data-action="slide"] { background:#efbc70; }
+.controls button[data-action="jump"] { background:#efbc70; }
 .controls small { font-size:10px; font-weight:900; letter-spacing:.2px; }
 .controls button:active,.controls button.pressed { background:#9db07a; box-shadow:0 0 0 var(--ink); transform:translateY(3px); }
 aside { background:#f4ddb27a; border:2px solid var(--espresso); border-radius:12px; padding:18px; box-shadow:4px 4px 0 #57302144; }
@@ -414,3 +414,18 @@ aside { background:#f4ddb27a; border:2px solid var(--espresso); border-radius:12
  .panel-caption { font-size:11px; }
 }
 @media(prefers-reduced-motion:reduce){.overlay,.controls button,#fill{transition:none}}
+
+/* Two-action controls; prominent exit on a completed run. */
+.controls { grid-template-columns:1fr 1.35fr 1fr; grid-template-rows:auto; }
+.controls [data-action] { grid-area:auto; }
+.secondary { display:block; width:100%; min-height:44px; margin-top:9px; border:2px solid var(--ink); border-radius:8px; background:var(--cream); color:var(--ink); font-size:14px; font-weight:900; box-shadow:0 3px 0 var(--ink); padding:9px; }
+#appShell[data-state="over"] .ticket h1 { font-size:clamp(34px,7vw,51px); margin:12px 0 8px; line-height:1; }
+#appShell[data-state="over"] #subtitle { margin:6px 0; }
+#appShell[data-state="over"] .ticket .micro { font-size:12px; margin-top:4px; }
+#appShell[data-state="over"] #missionShortcut { min-height:40px; }
+@media(orientation:landscape) and (max-height:600px) and (max-width:1100px) {
+ .controls { grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; }
+ .controls [data-action="left"] { grid-area:1/1; }
+ .controls [data-action="right"] { grid-area:1/2; }
+ .controls [data-action="jump"] { grid-area:2/1/3/3; }
+}

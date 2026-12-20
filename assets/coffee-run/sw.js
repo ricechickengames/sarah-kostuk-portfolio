@@ -1,5 +1,5 @@
 /* Coffee Run V7: cache a complete version, then update only between launches. */
-const VERSION='v7.2';
+const VERSION='v7.3';
 const PREFIX='coffee-run:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const PATHS=['./','./style.css','./game.js','./pwa.js','./manifest.webmanifest',
