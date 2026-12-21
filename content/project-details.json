@@ -10,7 +10,7 @@
       "category": "Web application",
       "image": "/assets/uploads/screenshot-2026-11-17-150840.png",
       "url": "https://weather-match-27c3b.web.app/",
-      "featured": true,
+      "featured": false,
       "tools": [],
       "repository": "",
       "textFile": "writing/project-weather-match.md"
@@ -22,7 +22,7 @@
       "status": "In progress",
       "image": "/assets/uploads/screenshot-2026-11-16-154859.png",
       "url": "https://teamstride-training.web.app/#overview",
-      "featured": true,
+      "featured": false,
       "tools": [],
       "repository": "",
       "textFile": "writing/project-team-stride.md"
@@ -33,13 +33,11 @@
       "category": "Shared grocery-list application",
       "image": "/assets/citrus/preview.png",
       "url": "https://citrus-grocery-list.netlify.app/",
-      "featured": false,
+      "featured": true,
       "tools": [
         "HTML",
         "CSS",
         "JavaScript",
-        "localStorage",
-        "Supabase",
         "Netlify",
         "Progressive Web App"
       ],
@@ -52,7 +50,7 @@
       "category": "Browser game",
       "image": "/assets/coffee-run/portfolio-depresso.png",
       "url": "https://sarah-kostuk-portfolio.pages.dev/assets/coffee-run/index.html",
-      "featured": false,
+      "featured": true,
       "tools": [
         "HTML",
         "CSS",
