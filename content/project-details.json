@@ -38,6 +38,8 @@
         "HTML",
         "CSS",
         "JavaScript",
+        "localStorage",
+        "Supabase",
         "Netlify",
         "Progressive Web App"
       ],
