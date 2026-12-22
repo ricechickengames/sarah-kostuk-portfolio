@@ -400,6 +400,214 @@
       "author": "C. S. Lewis",
       "color": "blue",
       "cover": "https://covers.openlibrary.org/b/isbn/9780064471046-L.jpg"
+    },
+    {
+      "title": "Oral History",
+      "author": "Lee Smith",
+      "color": "sage",
+      "cover": "https://covers.openlibrary.org/b/id/4011938-L.jpg"
+    },
+    {
+      "title": "As for Me and My House",
+      "author": "Sinclair Ross",
+      "color": "rose",
+      "cover": "https://covers.openlibrary.org/b/id/4716915-L.jpg"
+    },
+    {
+      "title": "The Saga of Grettir the Strong",
+      "author": "Anonymous",
+      "color": "blue",
+      "cover": "https://covers.openlibrary.org/b/id/14514604-L.jpg"
+    },
+    {
+      "title": "A View from the Bridge",
+      "author": "Arthur Miller",
+      "color": "honey",
+      "cover": "https://covers.openlibrary.org/b/id/9184459-L.jpg"
+    },
+    {
+      "title": "Eye of the Crow",
+      "author": "Shane Peacock",
+      "color": "lilac",
+      "cover": "https://covers.openlibrary.org/b/id/6820345-L.jpg"
+    },
+    {
+      "title": "Found",
+      "author": "Margaret Peterson Haddix",
+      "color": "cream",
+      "cover": "https://covers.openlibrary.org/b/id/13223394-L.jpg"
+    },
+    {
+      "title": "Throw Like a Girl",
+      "author": "Jennie Finch",
+      "color": "sage",
+      "cover": "https://covers.openlibrary.org/b/id/14525729-L.jpg"
+    },
+    {
+      "title": "Cultural Anthropology",
+      "author": "Barbara D. Miller",
+      "color": "rose",
+      "cover": "https://covers.openlibrary.org/b/id/1145528-L.jpg"
+    },
+    {
+      "title": "Religion and Culture",
+      "author": "Richard D. Hecht and Vincent F. Biondo III (editors)",
+      "color": "blue"
+    },
+    {
+      "title": "The Night Circus",
+      "author": "Erin Morgenstern",
+      "color": "honey",
+      "cover": "https://covers.openlibrary.org/b/id/8773134-L.jpg"
+    },
+    {
+      "title": "The Madman’s Daughter",
+      "author": "Megan Shepherd",
+      "color": "lilac",
+      "cover": "https://covers.openlibrary.org/b/id/9572632-L.jpg"
+    },
+    {
+      "title": "The Handmaid’s Tale",
+      "author": "Margaret Atwood",
+      "color": "cream",
+      "cover": "https://covers.openlibrary.org/b/id/8231851-L.jpg"
+    },
+    {
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "color": "sage",
+      "cover": "https://covers.openlibrary.org/b/id/6717853-L.jpg"
+    },
+    {
+      "title": "The Breadwinner",
+      "author": "Deborah Ellis",
+      "color": "rose",
+      "cover": "https://covers.openlibrary.org/b/id/9255779-L.jpg"
+    },
+    {
+      "title": "Dear John",
+      "author": "Nicholas Sparks",
+      "color": "blue",
+      "cover": "https://covers.openlibrary.org/b/id/2379032-L.jpg"
+    },
+    {
+      "title": "Hitler in Los Angeles",
+      "author": "Steven J. Ross",
+      "color": "honey",
+      "cover": "https://covers.openlibrary.org/b/id/8757722-L.jpg"
+    },
+    {
+      "title": "Harry Potter and the Philosopher’s Stone",
+      "author": "J. K. Rowling",
+      "color": "sage",
+      "cover": "https://covers.openlibrary.org/b/id/15155833-L.jpg"
+    },
+    {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "author": "J. K. Rowling",
+      "color": "rose",
+      "cover": "https://covers.openlibrary.org/b/id/15158664-L.jpg"
+    },
+    {
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "author": "J. K. Rowling",
+      "color": "blue",
+      "cover": "https://covers.openlibrary.org/b/id/10580435-L.jpg"
+    },
+    {
+      "title": "Harry Potter and the Goblet of Fire",
+      "author": "J. K. Rowling",
+      "color": "honey",
+      "cover": "https://covers.openlibrary.org/b/id/12059372-L.jpg"
+    },
+    {
+      "title": "Harry Potter and the Order of the Phoenix",
+      "author": "J. K. Rowling",
+      "color": "lilac",
+      "cover": "https://covers.openlibrary.org/b/id/15158666-L.jpg"
+    },
+    {
+      "title": "Harry Potter and the Half-Blood Prince",
+      "author": "J. K. Rowling",
+      "color": "cream",
+      "cover": "https://covers.openlibrary.org/b/id/10716273-L.jpg"
+    },
+    {
+      "title": "Harry Potter and the Deathly Hallows",
+      "author": "J. K. Rowling",
+      "color": "sage",
+      "cover": "https://covers.openlibrary.org/b/id/15158660-L.jpg"
+    },
+    {
+      "title": "Dubliners",
+      "author": "James Joyce",
+      "color": "rose",
+      "cover": "https://covers.openlibrary.org/b/id/8216412-L.jpg"
+    },
+    {
+      "title": "Uncle John’s Bathroom Readers",
+      "author": "Bathroom Readers’ Institute",
+      "color": "blue"
+    },
+    {
+      "title": "The Encyclopedia of Immaturity",
+      "author": "Klutz",
+      "color": "honey",
+      "cover": "https://covers.openlibrary.org/b/id/8011753-L.jpg"
+    },
+    {
+      "title": "Binti",
+      "author": "Nnedi Okorafor",
+      "color": "lilac",
+      "cover": "https://covers.openlibrary.org/b/id/8441703-L.jpg"
+    },
+    {
+      "title": "Inkheart",
+      "author": "Cornelia Funke",
+      "color": "sage",
+      "cover": "https://covers.openlibrary.org/b/id/14368458-L.jpg"
+    },
+    {
+      "title": "Inkspell",
+      "author": "Cornelia Funke",
+      "color": "rose",
+      "cover": "https://covers.openlibrary.org/b/id/278360-L.jpg"
+    },
+    {
+      "title": "Inkdeath",
+      "author": "Cornelia Funke",
+      "color": "blue",
+      "cover": "https://covers.openlibrary.org/b/id/6734140-L.jpg"
+    },
+    {
+      "title": "Twilight",
+      "author": "Stephenie Meyer",
+      "color": "honey",
+      "cover": "https://covers.openlibrary.org/b/id/12641977-L.jpg"
+    },
+    {
+      "title": "New Moon",
+      "author": "Stephenie Meyer",
+      "color": "lilac",
+      "cover": "https://covers.openlibrary.org/b/id/12643406-L.jpg"
+    },
+    {
+      "title": "Eclipse",
+      "author": "Stephenie Meyer",
+      "color": "cream",
+      "cover": "https://covers.openlibrary.org/b/id/12643410-L.jpg"
+    },
+    {
+      "title": "Breaking Dawn",
+      "author": "Stephenie Meyer",
+      "color": "sage",
+      "cover": "https://covers.openlibrary.org/b/id/12643419-L.jpg"
+    },
+    {
+      "title": "Elder Race",
+      "author": "Adrian Tchaikovsky",
+      "color": "rose",
+      "cover": "https://covers.openlibrary.org/b/id/11523438-L.jpg"
     }
   ],
   "aboutFile": "writing/about.md",
