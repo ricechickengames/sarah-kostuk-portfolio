@@ -31,6 +31,21 @@
       "src": "/assets/art-library/0da231bab036d5b7-Screenshot-2026-11-18-115829.png",
       "type": "image",
       "alt": "Custom vacation T-shirt graphic"
+    },
+    {
+      "src": "/assets/graphic-design/spring-softball-camp.png",
+      "type": "image",
+      "alt": "Spring softball camp promotional design"
+    },
+    {
+      "src": "/assets/graphic-design/player-spotlight.png",
+      "type": "image",
+      "alt": "Hanna Miller player spotlight design"
+    },
+    {
+      "src": "/assets/graphic-design/captain-vote.png",
+      "type": "image",
+      "alt": "Ava Bridge captain vote design"
     }
   ],
   "textFile": "writing/graphic-design.md"
