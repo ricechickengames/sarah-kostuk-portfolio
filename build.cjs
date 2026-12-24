@@ -13,9 +13,7 @@ for(const file of files.filter(file=>file.endsWith('.html'))){const target=path.
 // Publish portfolio content only; no CMS, config or login scripts.
 const artItems=require('./art-library.cjs').compileArtLibrary(path.join(__dirname,'art-library/media.json'),output);
 const graphics=JSON.parse(fs.readFileSync(path.join(__dirname,'content/graphic-design.json'),'utf8'));
-if(graphics.id!=='graphic-design'||!Array.isArray(graphics.items))throw Error('Invalid graphic design collection');
-const movedSources=new Set(graphics.items.map(item=>item.src));
-if(movedSources.size!==graphics.items.length||graphics.items.some(item=>!artItems?.some(art=>art.src===item.src)))throw Error('Graphic design items must match existing artwork assets');
+const movedSources=require('./graphic-library.cjs').validateGraphics(graphics,artItems,__dirname);
 fs.writeFileSync(path.join(output,'content/art-media.json'),JSON.stringify(artItems.filter(item=>!movedSources.has(item.src))));
 require('./project-sites.cjs').compileProjectSites(path.join(__dirname,'project-bundles'),output);
 const content=JSON.parse(fs.readFileSync('content/portfolio.json','utf8'));if(!['computer-science','art-craft','softball'].every(id=>content.categories.some(category=>category.id===id)))throw Error('Missing portfolio collection');
