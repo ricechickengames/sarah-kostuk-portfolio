@@ -21,7 +21,7 @@ test('Graphic Design has its own folder and gallery, without duplicating moved a
   const app={innerHTML:''};
   await vm.runInNewContext(source,{document:{querySelector:()=>app},location:{pathname},fetch:async url=>({ok:true,json:async()=>url.endsWith('graphic-design.json')?structuredClone(graphics):url.endsWith('art-media.json')?structuredClone(full):structuredClone(content)}),console,URL});
   if(pathname==='/projects'){assert.match(app.innerHTML,/href="\/graphic-design"/);assert.match(app.innerHTML,/>Graphic Design<\/a>/)}
-  else if(pathname==='/graphic-design'){assert.match(app.innerHTML,/<h1>Graphic Design<\/h1>/);assert.equal((app.innerHTML.match(/data-photo-src=/g)||[]).length,6);assert.match(app.innerHTML,/Custom vacation T-shirt graphic/);assert.match(app.innerHTML,/photo-dialog/)}
+  else if(pathname==='/graphic-design'){assert.match(app.innerHTML,/<h1>Graphic Design<\/h1>/);assert.equal((app.innerHTML.match(/data-photo-src=/g)||[]).length,graphics.items.length);assert.match(app.innerHTML,/Custom vacation T-shirt graphic/);assert.match(app.innerHTML,/photo-dialog/)}
   else {for(const item of graphics.items)assert.ok(!app.innerHTML.includes(item.src));assert.match(app.innerHTML,/bison-painting/);assert.match(app.innerHTML,/technical-learner/)}
  }
 });
